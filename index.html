@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pires Elétrica - Serviços Elétricos Profissionais</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('../images/banner1.jpg'),
+                        url('../images/banner2.jpg'),
+                        url('../images/banner3.jpg');
+            background-size: cover;
+            background-position: center;
+            background-blend-mode: overlay;
+        }
+        .video-bg {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('../images/service_wiring.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .footer-bg {
+            background: linear-gradient(rgba(0,51,102,0.9), rgba(0,51,102,0.9)), 
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><path d="M500 100c220.914 0 400 179.086 400 400s-179.086 400-400 400S100 720.914 100 500 279.086 100 500 100z" fill="none" stroke="%23ffffff" stroke-width="1" opacity="0.1"/></svg>');
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Cabeçalho Superior -->
+    <header class="bg-blue-800 text-white py-2 px-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-sm">
+                "Pires Elétrica 2025"
+            </div>
+            <div class="flex items-center text-sm">
+                <i class="fas fa-phone mr-2"></i>
+                <span>(55) 9 9987-7737</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção do Logotipo e Menu Principal -->
+    <nav class="bg-white shadow-md py-4 px-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <!-- Logotipo -->
+            <div class="flex items-center">
+                <div class="w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center mr-3">
+                    <i class="fas fa-bolt text-blue-800 text-xl"></i>
+                </div>
+                <span class="text-xl font-bold text-blue-800">PIRES ELÉTRICA</span>
+            </div>
+            
+            <!-- Menu de Navegação -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-700 hover:text-blue-800 font-medium">HOME</a>
+                <div class="relative group">
+                    <a href="#servicos" class="text-gray-700 hover:text-blue-800 font-medium flex items-center">
+                        SERVIÇOS <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </a>
+                </div>
+                <div class="relative group">
+                    <a href="#cotacao" class="text-gray-700 hover:text-blue-800 font-medium flex items-center">
+                        COTAÇÃO <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </a>
+                </div>
+                <div class="relative group">
+                    <a href="#sobre" class="text-gray-700 hover:text-blue-800 font-medium flex items-center">
+                        SOBRE <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </a>
+                </div>
+                <div class="relative group">
+                    <a href="#contato" class="text-gray-700 hover:text-blue-800 font-medium flex items-center">
+                        CONTATO <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Menu Mobile -->
+            <div class="md:hidden">
+                <button id="mobile-menu-btn" class="text-gray-700">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden mt-4 bg-white border-t">
+            <div class="py-2">
+                <a href="#home" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">HOME</a>
+                <a href="#servicos" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">SERVIÇOS</a>
+                <a href="#cotacao" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">COTAÇÃO</a>
+                <a href="#sobre" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">SOBRE</a>
+                <a href="#contato" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">CONTATO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Seção do Banner Principal -->
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center text-white">
+        <div class="text-center" data-aos="fade-up">
+            <h1 class="hero-title text-4xl md:text-6xl font-bold mb-4">
+                Serviços de elétrica profissional
+            </h1>
+            <p class="text-xl md:text-2xl italic mb-8">
+                "Oferecemos serviços confiáveis e acessíveis"
+            </p>
+            <button class="bg-blue-800 hover:bg-blue-900 text-white font-bold py-4 px-8 rounded transition duration-300 transform hover:scale-105">
+                CONTATO
+            </button>
+        </div>
+    </section>
+
+    <!-- Seção de Introdução e Destaques -->
+    <section class="bg-blue-800">
+        <!-- Faixa Amarela -->
+        <div class="bg-yellow-400 py-4 px-4">
+            <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-800 text-lg mb-4 md:mb-0">
+                    Procurando um serviço de eletricista de qualidade e acessível?
+                </p>
+                <button class="bg-blue-400 hover:bg-blue-500 text-white font-bold py-3 px-6 rounded-full transition duration-300">
+                    Cotação
+                </button>
+            </div>
+        </div>
+
+        <!-- Cards de Destaque -->
+        <div class="py-16 px-4">
+            <div class="container mx-auto">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div class="counter-card bg-blue-100 border-4 border-yellow-400 rounded-lg p-6 text-center hover:transform hover:scale-105 transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                        <div class="text-yellow-500 text-4xl mb-4">
+                            <i class="fas fa-users"></i>
+                            <i class="fas fa-bolt ml-2"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">Muitos Clientes satisfeitos</h3>
+                        <p class="text-gray-700">Mais de <span class="counter-number font-bold text-blue-800">1000</span> clientes atendidos com excelência e qualidade em nossos serviços elétricos.</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-blue-100 border-4 border-yellow-400 rounded-lg p-6 text-center hover:transform hover:scale-105 transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                        <div class="text-yellow-500 text-4xl mb-4">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">Certificado de Excelência</h3>
+                        <p class="text-gray-700">Profissionais certificados e qualificados para garantir a segurança e qualidade dos serviços.</p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-blue-100 border-4 border-yellow-400 rounded-lg p-6 text-center hover:transform hover:scale-105 transition duration-300" data-aos="fade-up" data-aos-delay="300">
+                        <div class="text-yellow-500 text-4xl mb-4">
+                            <i class="fas fa-atom"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">Tecnologias mais recentes</h3>
+                        <p class="text-gray-700">Utilizamos as mais modernas tecnologias e equipamentos para oferecer soluções inovadoras.</p>
+                    </div>
+                </div>
+
+                <!-- Chamada para Ação -->
+                <div class="text-center mt-16" data-aos="fade-up">
+                    <h2 class="text-3xl md:text-4xl font-bold italic text-white mb-4">
+                        Entre em contato hoje mesmo e tenha um atendimento rápido e eficiente!
+                    </h2>
+                    <p class="text-cyan-300 text-xl">
+                        Entre em contato (55) 9 9987-7737
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços e Sobre a Empresa -->
+    <section id="servicos" class="py-16 px-4 bg-gray-50">
+        <div class="container mx-auto">
+            <!-- Serviços -->
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <!-- Serviço 1 -->
+                <div class="service-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300" data-aos="fade-up">
+                    <img src="../images/service_ac.webp" alt="Instalação de Ar Condicionado" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">Instalação de Ar Condicionado</h3>
+                        <p class="text-gray-700 mb-4">Instalação profissional de sistemas de ar condicionado residencial e comercial com garantia de qualidade.</p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Leia mais →</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 2 -->
+                <div class="service-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <img src="../images/service_wiring.jpg" alt="Fiação e Instalação" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">Fiação e Instalação</h3>
+                        <p class="text-gray-700 mb-4">Serviços completos de instalação elétrica, fiação e manutenção de sistemas elétricos residenciais e comerciais.</p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Leia mais →</a>
+                    </div>
+                </div>
+
+                <!-- Serviço 3 -->
+                <div class="service-card bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <img src="../images/service_security.jpg" alt="Sistemas de Segurança" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-800 mb-3">Sistemas de Segurança</h3>
+                        <p class="text-gray-700 mb-4">Instalação de sistemas de segurança, câmeras de monitoramento e alarmes para proteção completa.</p>
+                        <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Leia mais →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sobre a Empresa -->
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Coluna 1 -->
+                <div data-aos="fade-up">
+                    <h3 class="text-xl font-bold text-blue-800 mb-4">Algumas palavras sobre nós</h3>
+                    <p class="text-gray-700 mb-4">
+                        A Pires Elétrica é uma empresa especializada em serviços elétricos com mais de uma década de experiência no mercado. Oferecemos soluções completas e personalizadas para residências e empresas.
+                    </p>
+                    <p class="text-gray-700">
+                        Nossa equipe é formada por profissionais qualificados e certificados, garantindo a segurança e qualidade em todos os nossos serviços. Utilizamos equipamentos modernos e seguimos as normas técnicas mais rigorosas.
+                    </p>
+                </div>
+
+                <!-- Coluna 2 -->
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-bold text-blue-800 mb-4">Missão</h3>
+                    <p class="text-gray-700 mb-6">
+                        Nossa missão é fornecer serviços elétricos de alta qualidade, com segurança, eficiência e preços justos. Buscamos sempre a satisfação total de nossos clientes através de soluções inovadoras e atendimento personalizado.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check-circle text-yellow-500 mr-2"></i>
+                            Qualidade garantida em todos os serviços
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check-circle text-yellow-500 mr-2"></i>
+                            Atendimento personalizado
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check-circle text-yellow-500 mr-2"></i>
+                            Preços justos e competitivos
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3 -->
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-bold text-blue-800 mb-4">10 Anos de experiência</h3>
+                    <p class="text-gray-700 mb-6">
+                        Com mais de uma década no mercado, acumulamos vasta experiência em diversos tipos de instalações elétricas. Nossa trajetória é marcada pela confiança de nossos clientes e pela excelência em nossos serviços.
+                    </p>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Mais de 1000 projetos concluídos
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Equipe altamente qualificada
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-500 mr-2"></i>
+                            Tecnologia de ponta
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Vídeo -->
+    <section class="video-bg py-20 px-4 text-white text-center">
+        <div class="container mx-auto" data-aos="fade-up">
+            <div class="mb-4">
+                <div class="w-16 h-1 bg-yellow-400 mx-auto mb-4"></div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                    VEJA UMA DEMONSTRAÇÃO DO NOSSO SERVIÇO
+                </h2>
+                <div class="w-16 h-1 bg-yellow-400 mx-auto mb-8"></div>
+            </div>
+            
+            <p class="text-lg md:text-xl mb-12 max-w-4xl mx-auto">
+                Além de oferecermos um serviço profissional, acreditamos que a qualidade sempre anda junto, temos as melhores práticas do mercado elétrico com profissionais qualificados
+            </p>
+            
+            <button class="w-20 h-20 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto hover:bg-opacity-30 transition duration-300 transform hover:scale-110">
+                <i class="fas fa-play text-2xl ml-1"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer-bg text-white">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Coluna 1 -->
+                <div data-aos="fade-up">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-bolt text-blue-800 text-xl"></i>
+                        </div>
+                        <span class="text-xl font-bold">PIRES ELÉTRICA</span>
+                    </div>
+                    <p class="text-gray-300 leading-relaxed">
+                        Há mais de 10 anos oferecendo serviços elétricos de qualidade para residências e empresas. Nossa equipe especializada está sempre pronta para atender suas necessidades com segurança e eficiência.
+                    </p>
+                </div>
+
+                <!-- Coluna 2 -->
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-xl font-bold mb-6">Descubra</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#sobre" class="text-gray-300 hover:text-yellow-400 transition duration-300">Sobre</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-yellow-400 transition duration-300">FAQ</a></li>
+                        <li><a href="#cotacao" class="text-gray-300 hover:text-yellow-400 transition duration-300">Cotação</a></li>
+                        <li><a href="#contato" class="text-gray-300 hover:text-yellow-400 transition duration-300">Contato</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-yellow-400 transition duration-300">Termos e condições</a></li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3 -->
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-xl font-bold mb-6">Contatos</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-home text-yellow-400 mr-3"></i>
+                            <span class="text-gray-300">Rua a ser vista, 100</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-yellow-400 mr-3"></i>
+                            <span class="text-gray-300">(55) 9 9987-7737</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-yellow-400 mr-3"></i>
+                            <span class="text-gray-300">info@pireseletrica.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Faixa Inferior -->
+        <div class="border-t border-gray-600 py-8">
+            <div class="container mx-auto px-4 text-center">
+                <!-- Ícones de Mídias Sociais -->
+                <div class="flex justify-center space-x-4 mb-4">
+                    <a href="#" class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center hover:bg-blue-700 transition duration-300">
+                        <i class="fab fa-facebook-f text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center hover:bg-blue-700 transition duration-300">
+                        <i class="fab fa-twitter text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center hover:bg-blue-700 transition duration-300">
+                        <i class="fab fa-google text-white"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-blue-900 rounded-full flex items-center justify-center hover:bg-blue-700 transition duration-300">
+                        <i class="fab fa-vimeo-v text-white"></i>
+                    </a>
+                </div>
+                
+                <!-- Texto de Direitos Autorais -->
+                <p class="text-gray-300 text-sm">
+                    © Pires Elétrica em Parceria com AX designer - Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+
+        <!-- Botão "Voltar ao Topo" -->
+        <button id="back-to-top" class="fixed bottom-8 right-8 w-12 h-12 bg-black text-white rounded-full flex items-center justify-center hover:bg-gray-800 transition duration-300 opacity-0 invisible">
+            <i class="fas fa-chevron-up"></i>
+        </button>
+    </footer>
+</body>
+</html>
+
